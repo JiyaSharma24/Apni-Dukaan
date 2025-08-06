@@ -1,0 +1,9 @@
+express - for creating server
+cors- to resolve  the course error occur during frontend and backend
+mongoose-  for connecting the server with mongodb
+jsonwedtoken- to make token
+bcrypt.js-plian password to convert in #
+cookie-parser- to handle the client side cookies
+dotenv- accessing the enviroment  variable
+helmet- express  to send http resquest
+morgan- api to run terminal  

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mgs</title>
+</head>
+<body>
+  <h1> Welcome To Mangu General Store</h1>
+
+   <h5> all products</h5>
+<a href="/Product/new" class ="btn btn-sucess">Add new product</a>
+<ul></ul>
+  <% allProduct.forEach(product => { %>
+  <li>
+  <p> <%= product.name %> 
+  <img src="<%= product.image %>"/>
+    <br>
+    <%= product.price %></p>
+    <a href="/Product/<%= product._id%>"> View Details</a>
+
+    <!-- <a href="/product/ <%= product._id.trim %>"><%= product.name %></a> -->
+  </li>
+<% }) %>
+</ul>
+</body> 
+</html>
